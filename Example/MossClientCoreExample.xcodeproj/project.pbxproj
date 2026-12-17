@@ -1,0 +1,526 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F262E6F4ECC3ECBD4402320 /* FileCryptoHeaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2F78536ADC61EE62AD5706 /* FileCryptoHeaderTests.swift */; };
+		334B5AA34F71EEA535B10175 /* WCDBSwiftDynamic in Frameworks */ = {isa = PBXBuildFile; productRef = D2A32A077D61CA2158E63268 /* WCDBSwiftDynamic */; };
+		3A0A977E6106D0ED91672B10 /* MossClientCore in Frameworks */ = {isa = PBXBuildFile; productRef = FCB4E3606672CEE1C6B32743 /* MossClientCore */; };
+		4A1A9A699CC3CE58F3BB0044 /* FileCryptoDemoFileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A758F790C53B5C48B0425D7C /* FileCryptoDemoFileStore.swift */; };
+		53CF398D9C7F942C435435A9 /* EncryptedFileLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14FBA16E8C0A96C1B1731D48 /* EncryptedFileLayoutTests.swift */; };
+		58ED7B2DF64B27C26F9FE2F9 /* MossClientCore in Frameworks */ = {isa = PBXBuildFile; productRef = 137BCD207A9F3296999637AB /* MossClientCore */; };
+		5CE0F1C5D4A0CFEF024B6D27 /* FileCryptoDemoState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CA6357BEA06DCC5E5371B47 /* FileCryptoDemoState.swift */; };
+		71578C9A2ED178CFB038B7CA /* MossClientCoreTestFixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 696C1868C4F2A7BB9EE361A3 /* MossClientCoreTestFixtures.swift */; };
+		760FCDE89EC65D03F64D2D69 /* FileCryptoDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2338219931945EFEB8F51DE /* FileCryptoDemoView.swift */; };
+		8EF7252F49D4D6F2EC296C1F /* MossClientCoreExampleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9E7D60C0B9BA750A2B02604 /* MossClientCoreExampleApp.swift */; };
+		A2E6A3A65CF1764315EC08C1 /* MossClientCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF221D46744E2BAA4BA6174 /* MossClientCoreTests.swift */; };
+		E82A60606226AB59B457BB03 /* FileCryptoDemoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 088C094384B648D35BC2913A /* FileCryptoDemoViewModel.swift */; };
+		E9447169F3538829F86A98FD /* FileChunkCryptoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8720BD8E9FDEF15A24F939E /* FileChunkCryptoTests.swift */; };
+		ED97E9F95A0EAEAC2D901286 /* FileCryptoDerivationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58803C72506E1D37A78E9B2 /* FileCryptoDerivationTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7D16689291F6DC3031F2DF90 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6F3278722269A448DBC1149D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8A3CEB1DBEFA14931550753C;
+			remoteInfo = MossClientCoreExample;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00DC56E5B7F283543FD5BA91 /* MossClientCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = MossClientCore; path = ..; sourceTree = SOURCE_ROOT; };
+		088C094384B648D35BC2913A /* FileCryptoDemoViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCryptoDemoViewModel.swift; sourceTree = "<group>"; };
+		14FBA16E8C0A96C1B1731D48 /* EncryptedFileLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncryptedFileLayoutTests.swift; sourceTree = "<group>"; };
+		2D22873A4FA1D16AA945E758 /* MossClientCoreExample.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MossClientCoreExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3BF221D46744E2BAA4BA6174 /* MossClientCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MossClientCoreTests.swift; sourceTree = "<group>"; };
+		696C1868C4F2A7BB9EE361A3 /* MossClientCoreTestFixtures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MossClientCoreTestFixtures.swift; sourceTree = "<group>"; };
+		6D18641EA75DCD196BEC511D /* MossClientCoreExampleTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MossClientCoreExampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6F2F78536ADC61EE62AD5706 /* FileCryptoHeaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCryptoHeaderTests.swift; sourceTree = "<group>"; };
+		7CA6357BEA06DCC5E5371B47 /* FileCryptoDemoState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCryptoDemoState.swift; sourceTree = "<group>"; };
+		A758F790C53B5C48B0425D7C /* FileCryptoDemoFileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCryptoDemoFileStore.swift; sourceTree = "<group>"; };
+		B58803C72506E1D37A78E9B2 /* FileCryptoDerivationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCryptoDerivationTests.swift; sourceTree = "<group>"; };
+		D8720BD8E9FDEF15A24F939E /* FileChunkCryptoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileChunkCryptoTests.swift; sourceTree = "<group>"; };
+		E2338219931945EFEB8F51DE /* FileCryptoDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCryptoDemoView.swift; sourceTree = "<group>"; };
+		F9E7D60C0B9BA750A2B02604 /* MossClientCoreExampleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MossClientCoreExampleApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4690771A85642CDC88B109EB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A0A977E6106D0ED91672B10 /* MossClientCore in Frameworks */,
+				334B5AA34F71EEA535B10175 /* WCDBSwiftDynamic in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		804762A0C2EBE4264670591A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				58ED7B2DF64B27C26F9FE2F9 /* MossClientCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2E77A8B75AA050FDB6A1B5AF = {
+			isa = PBXGroup;
+			children = (
+				CC44312C793A1A006BF3869B /* MossClientCore */,
+				3A355E647472C10AAF167D6E /* MossClientCoreExample */,
+				D448C858828C437B6109BE8E /* Packages */,
+				F4482EFC2B0A09728C4FE42D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3A355E647472C10AAF167D6E /* MossClientCoreExample */ = {
+			isa = PBXGroup;
+			children = (
+				F9E7D60C0B9BA750A2B02604 /* MossClientCoreExampleApp.swift */,
+				3C33FC58C41D0796DBB5F120 /* FileCryptoDemo */,
+			);
+			path = MossClientCoreExample;
+			sourceTree = "<group>";
+		};
+		3C33FC58C41D0796DBB5F120 /* FileCryptoDemo */ = {
+			isa = PBXGroup;
+			children = (
+				A758F790C53B5C48B0425D7C /* FileCryptoDemoFileStore.swift */,
+				7CA6357BEA06DCC5E5371B47 /* FileCryptoDemoState.swift */,
+				E2338219931945EFEB8F51DE /* FileCryptoDemoView.swift */,
+				088C094384B648D35BC2913A /* FileCryptoDemoViewModel.swift */,
+			);
+			path = FileCryptoDemo;
+			sourceTree = "<group>";
+		};
+		6CD9E939637C918A7FB48613 /* MossClientCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				14FBA16E8C0A96C1B1731D48 /* EncryptedFileLayoutTests.swift */,
+				D8720BD8E9FDEF15A24F939E /* FileChunkCryptoTests.swift */,
+				B58803C72506E1D37A78E9B2 /* FileCryptoDerivationTests.swift */,
+				6F2F78536ADC61EE62AD5706 /* FileCryptoHeaderTests.swift */,
+				696C1868C4F2A7BB9EE361A3 /* MossClientCoreTestFixtures.swift */,
+				3BF221D46744E2BAA4BA6174 /* MossClientCoreTests.swift */,
+			);
+			path = MossClientCoreTests;
+			sourceTree = "<group>";
+		};
+		CC44312C793A1A006BF3869B /* MossClientCore */ = {
+			isa = PBXGroup;
+			children = (
+				F5BF38A5DD1A026F2055DA9C /* Tests */,
+			);
+			name = MossClientCore;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		D448C858828C437B6109BE8E /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				00DC56E5B7F283543FD5BA91 /* MossClientCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		F4482EFC2B0A09728C4FE42D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2D22873A4FA1D16AA945E758 /* MossClientCoreExample.app */,
+				6D18641EA75DCD196BEC511D /* MossClientCoreExampleTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F5BF38A5DD1A026F2055DA9C /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				6CD9E939637C918A7FB48613 /* MossClientCoreTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8A3CEB1DBEFA14931550753C /* MossClientCoreExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 972D64E745BF5296ED3A8085 /* Build configuration list for PBXNativeTarget "MossClientCoreExample" */;
+			buildPhases = (
+				12D785AA08AE6F8DF7C390A1 /* Sources */,
+				804762A0C2EBE4264670591A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MossClientCoreExample;
+			packageProductDependencies = (
+				137BCD207A9F3296999637AB /* MossClientCore */,
+			);
+			productName = MossClientCoreExample;
+			productReference = 2D22873A4FA1D16AA945E758 /* MossClientCoreExample.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C5A49D0518EF82DCBFE20215 /* MossClientCoreExampleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 58E31790061DD042EEBAE0A9 /* Build configuration list for PBXNativeTarget "MossClientCoreExampleTests" */;
+			buildPhases = (
+				8C9FE1DA8B79870663474652 /* Sources */,
+				4690771A85642CDC88B109EB /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6FDE10CE8CE5F9CB5CE6277E /* PBXTargetDependency */,
+			);
+			name = MossClientCoreExampleTests;
+			packageProductDependencies = (
+				FCB4E3606672CEE1C6B32743 /* MossClientCore */,
+				D2A32A077D61CA2158E63268 /* WCDBSwiftDynamic */,
+			);
+			productName = MossClientCoreExampleTests;
+			productReference = 6D18641EA75DCD196BEC511D /* MossClientCoreExampleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6F3278722269A448DBC1149D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = E8A233EBCC160C5947740529 /* Build configuration list for PBXProject "MossClientCoreExample" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2E77A8B75AA050FDB6A1B5AF;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E09DC2EA563998EA01F2CD7B /* XCRemoteSwiftPackageReference "wcdb" */,
+				5E05630F1D3F1CF2509B59A2 /* XCLocalSwiftPackageReference ".." */,
+			);
+			preferredProjectObjectVersion = 54;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8A3CEB1DBEFA14931550753C /* MossClientCoreExample */,
+				C5A49D0518EF82DCBFE20215 /* MossClientCoreExampleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		12D785AA08AE6F8DF7C390A1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A1A9A699CC3CE58F3BB0044 /* FileCryptoDemoFileStore.swift in Sources */,
+				5CE0F1C5D4A0CFEF024B6D27 /* FileCryptoDemoState.swift in Sources */,
+				760FCDE89EC65D03F64D2D69 /* FileCryptoDemoView.swift in Sources */,
+				E82A60606226AB59B457BB03 /* FileCryptoDemoViewModel.swift in Sources */,
+				8EF7252F49D4D6F2EC296C1F /* MossClientCoreExampleApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C9FE1DA8B79870663474652 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				53CF398D9C7F942C435435A9 /* EncryptedFileLayoutTests.swift in Sources */,
+				E9447169F3538829F86A98FD /* FileChunkCryptoTests.swift in Sources */,
+				ED97E9F95A0EAEAC2D901286 /* FileCryptoDerivationTests.swift in Sources */,
+				0F262E6F4ECC3ECBD4402320 /* FileCryptoHeaderTests.swift in Sources */,
+				71578C9A2ED178CFB038B7CA /* MossClientCoreTestFixtures.swift in Sources */,
+				A2E6A3A65CF1764315EC08C1 /* MossClientCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6FDE10CE8CE5F9CB5CE6277E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8A3CEB1DBEFA14931550753C /* MossClientCoreExample */;
+			targetProxy = 7D16689291F6DC3031F2DF90 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1DC526146167D3A8CFACED89 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = jp.moss.mossclientcore.example.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MossClientCoreExample.app/MossClientCoreExample";
+			};
+			name = Debug;
+		};
+		2EFF7AFF8C92127A7A5049AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = jp.moss.mossclientcore.example.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MossClientCoreExample.app/MossClientCoreExample";
+			};
+			name = Release;
+		};
+		3C09205130D6B78E81E7F51A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MossClientCore;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = jp.moss.mossclientcore.example;
+				PRODUCT_NAME = MossClientCoreExample;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ADD56C2DFB8FFB8E1699FE60 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MossClientCore;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = jp.moss.mossclientcore.example;
+				PRODUCT_NAME = MossClientCoreExample;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C6AB6A2BDB361E39DA3D395C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		FF978365C1DD1AAC6D99ACE1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		58E31790061DD042EEBAE0A9 /* Build configuration list for PBXNativeTarget "MossClientCoreExampleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DC526146167D3A8CFACED89 /* Debug */,
+				2EFF7AFF8C92127A7A5049AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		972D64E745BF5296ED3A8085 /* Build configuration list for PBXNativeTarget "MossClientCoreExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADD56C2DFB8FFB8E1699FE60 /* Debug */,
+				3C09205130D6B78E81E7F51A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E8A233EBCC160C5947740529 /* Build configuration list for PBXProject "MossClientCoreExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C6AB6A2BDB361E39DA3D395C /* Debug */,
+				FF978365C1DD1AAC6D99ACE1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		5E05630F1D3F1CF2509B59A2 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E09DC2EA563998EA01F2CD7B /* XCRemoteSwiftPackageReference "wcdb" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Tencent/wcdb.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.1.16;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		137BCD207A9F3296999637AB /* MossClientCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MossClientCore;
+		};
+		D2A32A077D61CA2158E63268 /* WCDBSwiftDynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E09DC2EA563998EA01F2CD7B /* XCRemoteSwiftPackageReference "wcdb" */;
+			productName = WCDBSwiftDynamic;
+		};
+		FCB4E3606672CEE1C6B32743 /* MossClientCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MossClientCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6F3278722269A448DBC1149D /* Project object */;
+}

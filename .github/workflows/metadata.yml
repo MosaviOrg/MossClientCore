@@ -1,0 +1,114 @@
+name: PR Metadata
+
+on:
+  pull_request:
+    types:
+      - opened
+      - edited
+      - synchronize
+      - reopened
+      - ready_for_review
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate PR metadata
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Validate title and description
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require("node:fs");
+
+          const event = JSON.parse(
+            fs.readFileSync(process.env.GITHUB_EVENT_PATH, "utf8")
+          );
+          const pullRequest = event.pull_request;
+          const title = (pullRequest?.title ?? "").trim();
+          const body = pullRequest?.body ?? "";
+          const errors = [];
+
+          const titlePattern = /^(feat|fix|refactor|test|docs|build|ci|chore|perf)(\([a-z0-9][a-z0-9-]*\))?!?: \S.+$/;
+          const nonEnglishScriptPattern = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af\uf900-\ufaff]/u;
+
+          if (!titlePattern.test(title)) {
+            errors.push(
+              "PR title must follow '<type>(<optional-scope>): <summary>' with an allowed Conventional Commit type."
+            );
+          }
+
+          if (title.length > 72) {
+            errors.push("PR title must be 72 characters or fewer.");
+          }
+
+          if (title.endsWith(".")) {
+            errors.push("PR title must not end with a period.");
+          }
+
+          if (nonEnglishScriptPattern.test(`${title}\n${body}`)) {
+            errors.push("PR title and description must be written in English.");
+          }
+
+          function getSectionContent(name) {
+            const heading = new RegExp(`^## ${name}\\s*$`, "m");
+            const match = heading.exec(body);
+
+            if (!match) {
+              return null;
+            }
+
+            const start = match.index + match[0].length;
+            const remainder = body.slice(start);
+            const nextHeading = remainder.search(/^##\s+/m);
+            const rawContent = nextHeading === -1
+              ? remainder
+              : remainder.slice(0, nextHeading);
+
+            return rawContent
+              .replace(/<!--[\s\S]*?-->/g, "")
+              .trim();
+          }
+
+          const requiredSections = [
+            "Summary",
+            "Changes",
+            "Testing",
+            "Breaking Changes"
+          ];
+
+          const sections = Object.fromEntries(
+            requiredSections.map((name) => [name, getSectionContent(name)])
+          );
+
+          for (const [name, content] of Object.entries(sections)) {
+            if (content === null) {
+              errors.push(`PR description is missing the '## ${name}' section.`);
+            } else if (!/[A-Za-z0-9]/.test(content)) {
+              errors.push(`PR description must complete the '## ${name}' section.`);
+            }
+          }
+
+          const testing = sections.Testing ?? "";
+          const hasCompletedCheck = /-\s*\[[xX]\]/.test(testing);
+          const explainsNoTesting = /\bnot run\b/i.test(testing);
+
+          if (testing && !hasCompletedCheck && !explainsNoTesting) {
+            errors.push(
+              "Testing must include a completed checkbox or explain that checks were not run."
+            );
+          }
+
+          if (errors.length > 0) {
+            for (const error of errors) {
+              console.error(`::error::${error}`);
+            }
+            process.exit(1);
+          }
+
+          console.log("PR metadata is valid.");
+          NODE

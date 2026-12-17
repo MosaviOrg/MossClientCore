@@ -1,0 +1,31 @@
+{
+  "version": "test-fixture",
+  "rules": [
+    {
+      "version": "9.9.3",
+      "description": "Matches one synthetic message type",
+      "match_mode": "or",
+      "conditions": {
+        "msg_type": ["9001"]
+      }
+    },
+    {
+      "version": "9.9.2",
+      "description": "Matches synthetic message types with a fixture field",
+      "match_mode": "or",
+      "conditions": {
+        "extra_fields": ["test_encrypted_field"],
+        "msg_type": ["9002", "9003", "9006", "9011"]
+      }
+    },
+    {
+      "version": "9.9.1",
+      "description": "Matches synthetic actions",
+      "match_mode": "or",
+      "conditions": {
+        "content": ["\"action\":\"grant\"", "\"action\":\"revoke\""],
+        "msg_type": ["9010"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "expected_version": "9.9.3",
+    "expected_localization": null,
+    "events": [
+      {
+        "kind": 1,
+        "id": "0000000000000000000000000000000000000000000000000000000000000001",
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 1,
+        "tags": [
+          ["msg_type", "9001"]
+        ],
+        "content": "fixture-content",
+        "sig": null
+      }
+    ]
+  },
+  {
+    "expected_version": "9.9.2",
+    "expected_localization": null,
+    "events": [
+      {
+        "kind": 1,
+        "id": "0000000000000000000000000000000000000000000000000000000000000002",
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 2,
+        "tags": [
+          ["msg_type", "9002"],
+          ["extra", "{\"test_encrypted_field\":\"fixture-value\"}"]
+        ],
+        "content": "fixture-content",
+        "sig": null
+      },
+      {
+        "kind": 1,
+        "id": "0000000000000000000000000000000000000000000000000000000000000003",
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 3,
+        "tags": [
+          ["msg_type", "9003"],
+          ["extra", "{\"test_encrypted_field\":\"fixture-value\"}"]
+        ],
+        "content": "fixture-content",
+        "sig": null
+      },
+      {
+        "kind": 1,
+        "id": "0000000000000000000000000000000000000000000000000000000000000004",
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 4,
+        "tags": [
+          ["msg_type", "9006"],
+          ["extra", "{\"test_encrypted_field\":\"fixture-value\"}"]
+        ],
+        "content": "fixture-content",
+        "sig": null
+      },
+      {
+        "kind": 1,
+        "id": "0000000000000000000000000000000000000000000000000000000000000005",
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 5,
+        "tags": [
+          ["msg_type", "9011"],
+          ["extra", "{\"test_encrypted_field\":\"fixture-value\"}"]
+        ],
+        "content": "fixture-content",
+        "sig": null
+      }
+    ]
+  },
+  {
+    "expected_version": "9.9.1",
+    "expected_localization": null,
+    "events": [
+      {
+        "kind": 1,
+        "id": "0000000000000000000000000000000000000000000000000000000000000006",
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 6,
+        "tags": [
+          ["msg_type", "9010"]
+        ],
+        "content": "{\"action\":\"revoke\",\"subject\":\"fixture\"}",
+        "sig": null
+      },
+      {
+        "kind": 1,
+        "id": "0000000000000000000000000000000000000000000000000000000000000007",
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 7,
+        "tags": [
+          ["msg_type", "9010"]
+        ],
+        "content": "{\"action\":\"grant\",\"subject\":\"fixture\"}",
+        "sig": null
+      }
+    ]
+  },
+  {
+    "expected_version": null,
+    "expected_localization": null,
+    "events": [
+      {
+        "kind": 1,
+        "id": "0000000000000000000000000000000000000000000000000000000000000008",
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 8,
+        "tags": [
+          ["msg_type", "9000"]
+        ],
+        "content": "{\"action\":\"grant\",\"secondary_action\":\"revoke\"}",
+        "sig": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+name: MossClientCoreExample
+
+options:
+  bundleIdPrefix: jp.moss.mossclientcore
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "15.0"
+
+packages:
+  MossClientCore:
+    path: ..
+  WCDB:
+    url: https://github.com/Tencent/wcdb.git
+    from: 2.1.16
+
+settings:
+  base:
+    SWIFT_VERSION: 5.9
+
+targets:
+  MossClientCoreExample:
+    type: application
+    platform: iOS
+    sources:
+      - MossClientCoreExample
+    dependencies:
+      - package: MossClientCore
+        product: MossClientCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: jp.moss.mossclientcore.example
+        PRODUCT_NAME: MossClientCoreExample
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: MossClientCore
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        SUPPORTS_MACCATALYST: NO
+        TARGETED_DEVICE_FAMILY: "1,2"
+
+  MossClientCoreExampleTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: ../Tests/MossClientCoreTests
+    dependencies:
+      - target: MossClientCoreExample
+      - package: MossClientCore
+        product: MossClientCore
+      - package: WCDB
+        product: WCDBSwiftDynamic
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: jp.moss.mossclientcore.example.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  MossClientCoreExample:
+    build:
+      targets:
+        MossClientCoreExample: all
+        MossClientCoreExampleTests:
+          - test
+    test:
+      gatherCoverageData: true
+      targets:
+        - MossClientCoreExampleTests
+    run:
+      config: Debug
